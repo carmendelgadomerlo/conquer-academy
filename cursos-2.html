@@ -3,8 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Academia Conquer Blocks</title>
-    <meta name="description" content="Academia desarrollo full stack" />
+    <title>Curso de CSS</title>
+    <meta
+      name="description"
+      content="Curso de CSS de la academia Conquer Blocks"
+    />
   </head>
   <body>
     <header>
@@ -29,7 +32,176 @@
         </ul>
       </nav>
     </header>
-    <main></main>
+    <main>
+      <article>
+        <h1>Curso de CSS</h1>
+        <picture>
+          <!--Si el navegador entiende webp, elige el tamaño que corresponda-->
+          <source
+            type="image/webp"
+            srcset="img/icono-css-400.webp 400w, img/icono-css-800.webp 800w"
+            sizes="800px"
+          />
+          <!--Si no, tiene esta JPG-->
+          <img
+            src="img/icono-css-800.jpg"
+            alt="Icono de CSS"
+            width="800"
+            height="864"
+          />
+        </picture>
+        <h2>Temario</h2>
+        <ol>
+          <li>
+            Fundamentos, cascada y modelo de caja.
+            <ul>
+              <li>
+                Cómo conectar CSS a HTML (externo, interno e inline), sintaxis
+                de reglas y comentarios.
+              </li>
+              <li>
+                Selectores (de etiqueta, clase, ID, atributos, pseudo-clases y
+                pseudo-elementos), cascada, especificidad y herencia.
+              </li>
+              <li>El modelo de caja y desbordamiento.</li>
+            </ul>
+          </li>
+          <li>
+            Color, tipografía, fondos y bordes.
+            <ul>
+              <li>Colores en CSS y unidades de medida.</li>
+              <li>
+                Tipografía web: familias tipográficas, espaciado e integración
+                de fuentes externas.
+              </li>
+              <li>Fondos, bordes redondeados, sombras y opacidad.</li>
+            </ul>
+          </li>
+          <li>
+            Posicionamiento y maquetación moderna (layout).
+            <ul>
+              <li>Flujo normal y la propiedad <code>display</code>.</li>
+              <li>Posicionamiento y apilamiento con <code>z-index</code></li>
+              <li>
+                Flexbox: eje principal y transversal, alineación, distribución y
+                wrap para componentes e interfaces en una dimensión.
+              </li>
+              <li>
+                CSS Grid: cuadrículas bidimensionales, definición de filas y
+                columnas, áreas y colocación de elementos.
+              </li>
+            </ul>
+          </li>
+          <li>
+            Diseño responsive, variables y animaciones.
+            <ul>
+              <li>
+                Enfoque mobile-first, media queries y adaptación fluida a
+                distintos tamaños de pantalla e imágenes responsive.
+              </li>
+              <li>Propiedades personalizadas (variables CSS).</li>
+              <li>
+                Transiciones, transformaciones y animaciones para mejorar la
+                retroalimentación visual sin sobrecargar la interfaz.
+              </li>
+            </ul>
+          </li>
+        </ol>
+        <table>
+          <caption>
+            Datos del curso
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Dato</th>
+              <th scope="col">Detalle</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Duración</th>
+              <td>6 semanas (aprox. 45 horas prácticas)</td>
+            </tr>
+            <tr>
+              <th scope="row">Nivel</th>
+              <td>
+                Principiante/Intermedio (requiere conocimientos básicos de HTML)
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Modalidad</th>
+              <td>100% online y a tu ritmo, con retos de maquetación</td>
+            </tr>
+            <tr>
+              <th scope="row">Requisitos</th>
+              <td>
+                Saber estructurar una página en HTML, editor de código y
+                navegador
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Certificación</th>
+              <td>
+                Certificado de finalización al completar los proyectos de diseño
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Precio</th>
+              <td>320€ (pago único o en 2 cuotas sin intereses)</td>
+            </tr>
+          </tbody>
+        </table>
+        <section>
+          <h2>Preguntas frecuentes</h2>
+          <details>
+            <summary>¿Necesito saber HTML antes de empezar?</summary>
+            <p>
+              Sí, conviene tener nociones básicas de HTML (etiquetas, estructura
+              de página, clases e IDs) porque CSS se aplica sobre documentos
+              HTML para darles estilo y diseño.
+            </p>
+          </details>
+          <details>
+            <summary>
+              ¿Por qué aprender Flexbox y CSS Grid en vez de maquetar con tablas
+              o float?
+            </summary>
+            <p>
+              Flexbox y CSS Grid son los estándares modernos para construir
+              interfaces limpias, flexibles y adaptables a cualquier pantalla,
+              evitando trucos antiguos difíciles de mantener.
+            </p>
+          </details>
+          <details>
+            <summary>
+              ¿Cómo se trabaja el diseño responsive en el curso?
+            </summary>
+            <p>
+              Verás cómo partir de un enfoque mobile-first, usar unidades
+              relativas y aplicar media queries para que tus páginas se vean
+              bien tanto en móvil como en tablet y escritorio.
+            </p>
+          </details>
+          <details>
+            <summary>¿Necesito instalar algún programa de pago?</summary>
+            <p>
+              No, solo necesitas un editor de código gratuito (como Visual
+              Studio Code) y un navegador web moderno con sus herramientas de
+              desarrollador.
+            </p>
+          </details>
+          <details>
+            <summary>¿Qué proyectos practicaré durante el curso?</summary>
+            <p>
+              Realizarás ejercicios y maquetaciones reales (como tarjetas,
+              menús, galerías o páginas adaptativas) que podrás ir sumando a tu
+              portafolio.
+            </p>
+          </details>
+        </section>
+      </article>
+      <p><a href="cursos.html">Volver a todos los cursos</a></p>
+    </main>
     <footer>
       <p>
         <small

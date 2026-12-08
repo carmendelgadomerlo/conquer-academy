@@ -3,8 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Academia Conquer Blocks</title>
-    <meta name="description" content="Academia desarrollo full stack" />
+    <title>Curso de HTML</title>
+    <meta
+      name="description"
+      content="Curso de HTML de la academia Conquer Blocks"
+    />
   </head>
   <body>
     <header>
@@ -29,7 +32,157 @@
         </ul>
       </nav>
     </header>
-    <main></main>
+    <main>
+      <article>
+        <h1>Curso de HTML</h1>
+        <picture>
+          <!--Si el navegador entiende webp, elige el tamaño que corresponda-->
+          <source
+            type="image/webp"
+            srcset="
+              img/icono-html5-400.webp 400w,
+              img/icono-html5-800.webp 800w
+            "
+            sizes="800px"
+          />
+          <!--Si no, tiene esta JPG-->
+          <img
+            src="img/icono-html5-800.jpg"
+            alt="Icono de HTML5"
+            width="800"
+            height="976"
+          />
+        </picture>
+        <h2>Temario</h2>
+        <ol>
+          <li>
+            Fundamentos y estructura de la web.
+            <ul>
+              <li>
+                Cómo funciona internet, navegadores, servidores y rutas de
+                archivos.
+              </li>
+              <li>
+                Estructura básica de un documento HTML
+                <code>!DOCTYPE html, html, head, body</code> y metadatos.
+              </li>
+            </ul>
+          </li>
+          <li>
+            Texto, enlaces, listas y multimedia.
+            <ul>
+              <li>
+                Jerarquía de encabezados, párrafos, citas, énfasis y enlaces
+                internos/externos.
+              </li>
+              <li>
+                Listas ordenadas, desordenadas y de definición, e inserción de
+                imágenes, audio, vídeo y elementos incrustados.
+              </li>
+            </ul>
+          </li>
+          <li>
+            Tablas, formularios y elementos interactivos.
+            <ul>
+              <li>Tablas de datos y agrupaciones de columnas.</li>
+              <li>
+                Formularios, tipos de campo, atributos de validación nativa y
+                etiquetas interactivas.
+              </li>
+            </ul>
+          </li>
+          <li>
+            HTML semántico, accesibilidad y SEO básico.
+            <ul>
+              <li>Etiquetas estructurales semánticas.</li>
+              <li>
+                Buenas prácticas de accesibilidad (atributos alt, roles y
+                etiquetas asociadas) y bases de HTML orientadas al
+                posicionamiento en buscadores.
+              </li>
+            </ul>
+          </li>
+        </ol>
+        <table>
+          <caption>
+            Datos del curso
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Dato</th>
+              <th scope="col">Detalle</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Duración</th>
+              <td>8 semanas (aprox. 60 horas prácticas)</td>
+            </tr>
+            <tr>
+              <th scope="row">Nivel</th>
+              <td>Principiante (desde cero, sin experiencia previa)</td>
+            </tr>
+            <tr>
+              <th scope="row">Modalidad</th>
+              <td>100% online y a tu ritmo, con retos prácticos</td>
+            </tr>
+            <tr>
+              <th scope="row">Requisitos</th>
+              <td>Ordenador con conexión a internet y ganas de practicar</td>
+            </tr>
+            <tr>
+              <th scope="row">Certificación</th>
+              <td>Certificación al completar el proyecto</td>
+            </tr>
+            <tr>
+              <th scope="row">Precio</th>
+              <td>350€ (pago único o en 2 cuotas sin intereses)</td>
+            </tr>
+          </tbody>
+        </table>
+        <section>
+          <h2>Preguntas frecuentes</h2>
+          <details>
+            <summary>¿Necesito saber programar antes de empezar?</summary>
+            <p>
+              No. El curso parte desde cero y explica cada concepto paso a paso
+              con ejemplos claros y ejercicios guiados.
+            </p>
+          </details>
+          <details>
+            <summary>¿Qué herramientas o programas necesito instalar?</summary>
+            <p>
+              Solo un editor de código gratuito (como Visual Studio Code) y un
+              navegador web moderno; te guiamos en la configuración desde el
+              primer día.
+            </p>
+          </details>
+          <details>
+            <summary>¿Cuánto tiempo a la semana conviene dedicarle?</summary>
+            <p>
+              Con unas 6 a 8 horas semanales puedes avanzar con comodidad,
+              combinar teoría breve y práctica, y completar los ejercicios sin
+              agobios.
+            </p>
+          </details>
+          <details>
+            <summary>¿Tendré proyectos para enseñar en mi portafolio?</summary>
+            <p>
+              Sí. Irás construyendo páginas reales y cerrarás el curso con un
+              proyecto final listo para publicar y mostrar.
+            </p>
+          </details>
+          <details>
+            <summary>¿Qué pasa si me atasco en algún ejercicio?</summary>
+            <p>
+              Contarás con guías paso a paso, soluciones comentadas y soporte
+              para resolver dudas y corregir errores habituales.
+            </p>
+          </details>
+        </section>
+      </article>
+      <p><a href="cursos.html">Volver a todos los cursos</a></p>
+    </main>
     <footer>
       <p>
         <small
