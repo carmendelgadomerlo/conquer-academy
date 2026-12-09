@@ -3,8 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Academia Conquer Blocks</title>
-    <meta name="description" content="Academia desarrollo full stack" />
+    <title>Contacto | Conquer Blocks</title>
+    <meta
+      name="description"
+      content="Contacta con la academia de Conquer Blocks"
+    />
+    <!--Favicon-->
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
   </head>
   <body>
     <header>
@@ -29,7 +38,79 @@
         </ul>
       </nav>
     </header>
-    <main></main>
+    <main>
+      <h1>Contáctanos</h1>
+      <section>
+        <h2>Encuéntranos aquí</h2>
+        <address>
+          <p>Calle Atocha, 25, planta 3, 28012 Madrid, España</p>
+          <p><a href="tel:+34910004218">Llámanos al 910 00 42 18</a></p>
+          <p>
+            <a href="mailto:info@conquerblocks-academia.es"
+              >Escríbenos al correo info@conquerblocks-academia.es</a
+            >
+          </p>
+        </address>
+      </section>
+      <section>
+        <h2>Nuestra ubicación</h2>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.7665676409356!2d-3.705161225649718!3d40.41402177143977!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4228800c81e2bf%3A0x45f3e6152fa3acc2!2sC.%20de%20Atocha%2C%2025%2C%20Centro%2C%2028012%20Madrid!5e0!3m2!1ses!2ses!4v1796813663982!5m2!1ses!2ses"
+          width="600"
+          height="450"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+          title="Mapa con la ubicación de Conquer Blocks"
+        >
+        </iframe>
+      </section>
+      <section>
+        <h2>Enviar peticiones</h2>
+        <p>
+          ¿Tienes dudas, inquietudes o quieres contarnos de ti? Rellena el
+          formulario y nuestro equipo se pondrá en contacto contigo.
+        </p>
+        <form action="#" method="post">
+          <p>
+            <label for="nombre">Nombre</label>
+            <input
+              type="text"
+              name="nombre"
+              id="nombre"
+              required
+              autocomplete="given-name"
+            />
+          </p>
+          <p>
+            <label for="email">Email</label>
+            <input
+              type="email"
+              name="email"
+              id="email"
+              required
+              autocomplete="email"
+            />
+          </p>
+          <p>
+            <label for="asunto">Asunto</label>
+            <input type="text" name="asunto" id="asunto" required />
+          </p>
+          <p>
+            <label for="mensaje">Mensaje</label>
+            <textarea
+              name="mensaje"
+              id="mensaje"
+              cols="30"
+              rows="5"
+              required
+            ></textarea>
+          </p>
+          <p><input type="submit" value="Enviar" /></p>
+        </form>
+      </section>
+    </main>
     <footer>
       <p>
         <small
