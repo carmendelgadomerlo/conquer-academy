@@ -3,8 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Academia Conquer Blocks</title>
-    <meta name="description" content="Academia desarrollo full stack" />
+    <title>Registro en Conquer Blocks</title>
+    <meta
+      name="description"
+      content="Formulario de registro en la academia de Conquer Blocks"
+    />
   </head>
   <body>
     <header>
@@ -29,7 +32,91 @@
         </ul>
       </nav>
     </header>
-    <main></main>
+    <main>
+      <h1>Formulario de registro</h1>
+      <form action="#" method="post" enctype="multipart/form-data">
+        <fieldset>
+          <legend>Datos personales</legend>
+          <p>
+            <label for="nombre">Nombre completo</label>
+            <input
+              type="text"
+              name="nombre"
+              id="nombre"
+              required
+              maxlength="50"
+              size="50"
+              autocomplete="name"
+            />
+          </p>
+          <p>
+            <label for="dni">DNI</label>
+            <input
+              type="text"
+              name="dni"
+              id="dni"
+              pattern="[0-9]{8}[A-Za-z]"
+              maxlength="9"
+              title="8 números y una letra"
+            />
+          </p>
+          <p>
+            <label for="fecha-nacimiento">Fecha de nacimiento</label>
+            <input
+              type="date"
+              name="fecha-nacimiento"
+              id="fecha-nacimiento"
+              autocomplete="bday"
+            />
+          </p>
+          <p>
+            <label for="email">Email</label>
+            <input
+              type="email"
+              name="email"
+              id="email"
+              size="45"
+              required
+              autocomplete="email"
+            />
+          </p>
+          <p>
+            <label for="direccion">Dirección</label>
+            <input
+              type="text"
+              name="direccion"
+              id="direccion"
+              size="40"
+              autocomplete="street-address"
+            />
+          </p>
+          <p>
+            <label for="pagina-web">Página web</label>
+            <input
+              type="url"
+              name="pagina-web"
+              id="pagina-web"
+              autocomplete="url"
+              size="40"
+            />
+          </p>
+          <p>
+            <label for="foto">Foto</label>
+            <input type="file" accept="image/*" name="foto" id="foto" />
+          </p>
+          <p>
+            <label for="biografia">Biografía</label>
+            <textarea
+              name="biografia"
+              id="biografia"
+              cols="50"
+              rows="10"
+            ></textarea>
+          </p>
+        </fieldset>
+        <p><input type="submit" value="Crear cuenta" /></p>
+      </form>
+    </main>
     <footer>
       <p>
         <small

@@ -3,8 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Academia Conquer Blocks</title>
-    <meta name="description" content="Academia desarrollo full stack" />
+    <title>Login | Conquer Blocks</title>
+    <meta
+      name="description"
+      content="Accede a tu cuenta de Conquer Blocks para continuar con tus cursos"
+    />
   </head>
   <body>
     <header>
@@ -29,7 +32,33 @@
         </ul>
       </nav>
     </header>
-    <main></main>
+    <main>
+      <h1>Login</h1>
+      <form action="#" method="post">
+        <p>
+          <label for="email">Email</label>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            autocomplete="email"
+            required
+          />
+        </p>
+        <p>
+          <label for="clave">Contraseña</label>
+          <input
+            type="password"
+            name="clave"
+            id="clave"
+            autocomplete="current-password"
+            required
+          />
+        </p>
+        <p><input type="submit" value="Iniciar sesión" /></p>
+      </form>
+      <p>¿No tienes cuenta? <a href="registro.html">Regístrate</a></p>
+    </main>
     <footer>
       <p>
         <small
